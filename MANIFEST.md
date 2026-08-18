@@ -25,3 +25,5 @@ We care about security and privacy the same way: as things that have to be built
 Not every good project belongs in 5000K. A 5000K project should leave a user more independent than it found them. It should reduce reliance on closed systems, hidden state, and accidental complexity. It should preserve exits where possible. It should respect the user's data, time, and attention. It should justify every major layer it introduces.
 
 We are builders. We carry independence in our heart. We build for our kind. We build for anyone who wants their software to stay theirs.
+
+5000Kingdoms
